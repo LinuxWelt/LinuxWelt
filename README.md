@@ -2,6 +2,8 @@
 
 Hier finden sich Code-Beispiele, Scriptdateien und die Downloads älterer Heft-DVDs von 2026-3 bis zurück zur LinuxWelt 2022-1 als ISO-Datei über Bittorrent und seit September 2022 auch als direkter Download (HTTP) von den Servern der Redaktion. Die ISO-Dateien sind alle auch für USB-Sticks geeignet, starten unter BIOS auch unter UEFI und zeigen ein Multibootmenü zur Auswahl der enhaltenen Systeme.
 
+Die Liste und das Archiv wird nicht mehr erweitert, denn diese Veröffentlichungen sind inzwischen auf Github eingestellt und finden sich nun auf der eigenen Webseite der LinuxWelt.
+
 # 💿 Liste der ISO-Dateien 
 
 ## 🐧LinuxWelt Heft-DVDs und Extra-DVDs als ISO-Datei
